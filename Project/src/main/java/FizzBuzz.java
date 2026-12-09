@@ -5,7 +5,9 @@ public class FizzBuzz {
 
     /** แปลงตัวเลข 1 ตัวเป็นข้อความตามกฎ FizzBuzz */
     public String convert(int n) {
-        // TODO Arnat:    FizzBuzz (หาร 3 และ 5 ลงตัว)
+        if (n % 3 == 0 && n % 5 == 0) {
+            return "FizzBuzz";
+        }
         // TODO Woraprat: Fizz (หาร 3 ลงตัว)
         if (n % 5 == 0) {
             return "Buzz";
